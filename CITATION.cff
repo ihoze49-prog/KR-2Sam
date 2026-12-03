@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these materials, cite the specific repository revision. This is a preliminary research deposit."
+title: "KR-2Sam: Validation of the Kaige Boundary in 2 Samuel"
+authors:
+  - family-names: Kim
+    given-names: Jong-Hoon
+repository-code: "https://github.com/ihoze49-prog/KR-2Sam"
+type: software
+version: "0.1.0-preliminary"
