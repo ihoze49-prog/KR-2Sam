@@ -1,0 +1,724 @@
+source_line,heading_type,chapter,verse,status
+18,chapter,1,,ordinary
+19,verse,1,1,ordinary
+70,verse,1,2,ordinary
+164,verse,1,3,ordinary
+197,verse,1,4,ordinary
+266,verse,1,5,ordinary
+291,verse,1,6,ordinary
+359,verse,1,7,ordinary
+388,verse,1,8,ordinary
+406,verse,1,9,ordinary
+461,verse,1,10,ordinary
+523,verse,1,11,ordinary
+579,verse,1,12,ordinary
+627,verse,1,13,ordinary
+654,verse,1,14,ordinary
+685,verse,1,15,ordinary
+722,verse,1,16,ordinary
+760,verse,1,17,ordinary
+777,verse,1,18,ordinary
+825,verse,1,19,ordinary
+891,verse,1,20,ordinary
+947,verse,1,21,ordinary
+1060,verse,1,22,ordinary
+1133,verse,1,23,ordinary
+1194,verse,1,24,ordinary
+1232,verse,1,25,ordinary
+1271,verse,1,26,ordinary
+1322,verse,1,27,ordinary
+1336,chapter,2,,ordinary
+1337,verse,2,1,ordinary
+1388,verse,2,2,ordinary
+1438,verse,2,3,ordinary
+1474,verse,2,4,ordinary
+1543,verse,2,5,ordinary
+1629,verse,2,6,ordinary
+1678,verse,2,7,ordinary
+1729,verse,2,8,ordinary
+1793,verse,2,9,ordinary
+1859,verse,2,10,ordinary
+1916,verse,2,11,ordinary
+1955,verse,2,12,ordinary
+2005,verse,2,13,ordinary
+2090,verse,2,14,ordinary
+2128,verse,2,15,ordinary
+2180,verse,2,16,ordinary
+2279,verse,2,17,ordinary
+2321,verse,2,18,ordinary
+2376,verse,2,19,ordinary
+2414,verse,2,20,ordinary
+2453,verse,2,21,ordinary
+2508,verse,2,22,ordinary
+2573,verse,2,23,complex heading
+2691,verse,2,24,ordinary
+2771,verse,2,25,ordinary
+2803,verse,2,26,ordinary
+2884,verse,2,27,ordinary
+2919,verse,2,28,ordinary
+2966,verse,2,29,ordinary
+3030,verse,2,30,ordinary
+3089,verse,2,31,ordinary
+3129,verse,2,32,ordinary
+3199,chapter,3,,ordinary
+3200,verse,3,1,ordinary
+3253,verse,3,2,ordinary
+3310,verse,3,3,ordinary
+3386,verse,3,4,ordinary
+3444,verse,3,5,ordinary
+3489,verse,3,6,ordinary
+3526,verse,3,7,ordinary
+3600,verse,3,8,ordinary
+3746,verse,3,9,ordinary
+3787,verse,3,10,ordinary
+3828,verse,3,11,ordinary
+3855,verse,3,12,ordinary
+3915,verse,3,13,ordinary
+3981,verse,3,14,ordinary
+4030,verse,3,15,ordinary
+4069,verse,3,16,ordinary
+4131,verse,3,17,ordinary
+4172,verse,3,18,ordinary
+4226,verse,3,19,ordinary
+4303,verse,3,20,ordinary
+4345,verse,3,21,ordinary
+4432,verse,3,22,ordinary
+4507,verse,3,23,ordinary
+4572,verse,3,24,ordinary
+4624,verse,3,25,ordinary
+4692,verse,3,26,ordinary
+4751,verse,3,27,ordinary
+4824,verse,3,28,ordinary
+4865,verse,3,29,ordinary
+4932,verse,3,30,ordinary
+4975,verse,3,31,ordinary
+5032,verse,3,32,ordinary
+5076,verse,3,33,ordinary
+5113,verse,3,34,ordinary
+5174,verse,3,35,ordinary
+5238,verse,3,36,ordinary
+5266,verse,3,37,ordinary
+5312,verse,3,38,ordinary
+5349,verse,3,39,ordinary
+5433,chapter,4,,ordinary
+5434,verse,4,1,ordinary
+5481,verse,4,2,ordinary
+5574,verse,4,3,ordinary
+5611,verse,4,4,ordinary
+5697,verse,4,5,ordinary
+5772,verse,4,6,ordinary
+5838,verse,4,7,ordinary
+5917,verse,4,8,ordinary
+6012,verse,4,9,ordinary
+6062,verse,4,10,ordinary
+6123,verse,4,11,ordinary
+6176,verse,4,12,ordinary
+6257,chapter,5,,ordinary
+6258,verse,5,1,ordinary
+6322,verse,5,2,ordinary
+6400,verse,5,3,ordinary
+6455,verse,5,4,ordinary
+6482,verse,5,5,ordinary
+6552,verse,5,6,ordinary
+6645,verse,5,7,ordinary
+6689,verse,5,8,ordinary
+6784,verse,5,9,ordinary
+6858,verse,5,10,ordinary
+6892,verse,5,11,ordinary
+6931,verse,5,12,ordinary
+6976,verse,5,13,ordinary
+7021,verse,5,14,ordinary
+7074,verse,5,15,ordinary
+7120,verse,5,16,ordinary
+7155,verse,5,16,complex heading
+7283,verse,5,17,ordinary
+7346,verse,5,18,ordinary
+7373,verse,5,19,ordinary
+7454,verse,5,20,ordinary
+7554,verse,5,21,ordinary
+7602,verse,5,22,ordinary
+7631,verse,5,23,ordinary
+7709,verse,5,24,ordinary
+7812,verse,5,25,ordinary
+7845,chapter,6,,ordinary
+7846,verse,6,1,ordinary
+7871,verse,6,2,ordinary
+7952,verse,6,3,ordinary
+8030,verse,6,4,ordinary
+8073,verse,6,5,ordinary
+8143,verse,6,6,ordinary
+8225,verse,6,7,ordinary
+8270,verse,6,8,ordinary
+8311,verse,6,9,ordinary
+8346,verse,6,10,ordinary
+8399,verse,6,11,ordinary
+8491,verse,6,12,ordinary
+8583,verse,6,13,ordinary
+8638,verse,6,14,ordinary
+8672,verse,6,15,ordinary
+8698,verse,6,16,ordinary
+8771,verse,6,17,ordinary
+8838,verse,6,18,ordinary
+8872,verse,6,19,ordinary
+8946,verse,6,20,ordinary
+9025,verse,6,21,ordinary
+9117,verse,6,22,ordinary
+9157,verse,6,23,ordinary
+9183,chapter,7,,ordinary
+9184,verse,7,1,ordinary
+9223,verse,7,2,ordinary
+9255,verse,7,3,ordinary
+9288,verse,7,4,ordinary
+9306,verse,7,5,ordinary
+9347,verse,7,6,ordinary
+9395,verse,7,7,ordinary
+9461,verse,7,8,ordinary
+9519,verse,7,9,complex heading
+9565,verse,7,10,complex heading
+9628,verse,7,11,complex heading
+9674,verse,7,12,complex heading
+9736,verse,7,13,complex heading
+9765,verse,7,14,complex heading
+9812,verse,7,15,complex heading
+9859,verse,7,16,complex heading
+9902,verse,7,17,complex heading
+9930,verse,7,18,complex heading
+9971,verse,7,19,complex heading
+10024,verse,7,20,complex heading
+10062,verse,7,21,complex heading
+10111,verse,7,22,complex heading
+10162,verse,7,23,complex heading
+10247,verse,7,24,complex heading
+10285,verse,7,25,complex heading
+10370,verse,7,26,complex heading
+10437,verse,7,27,complex heading
+10538,verse,7,28,complex heading
+10585,verse,7,29,complex heading
+10659,chapter,8,,ordinary
+10660,verse,8,1,ordinary
+10704,verse,8,2,ordinary
+10831,verse,8,3,ordinary
+10880,verse,8,4,ordinary
+10947,verse,8,5,ordinary
+10989,verse,8,6,ordinary
+11056,verse,8,7,ordinary
+11216,verse,8,8,ordinary
+11354,verse,8,9,ordinary
+11392,verse,8,10,ordinary
+11486,verse,8,11,ordinary
+11529,verse,8,12,ordinary
+11586,verse,8,13,ordinary
+11650,verse,8,14,ordinary
+11718,verse,8,15,ordinary
+11756,verse,8,16,ordinary
+11803,verse,8,17,ordinary
+11841,verse,8,18,ordinary
+11938,chapter,9,,ordinary
+11939,verse,9,1,ordinary
+11968,verse,9,2,ordinary
+12030,verse,9,3,ordinary
+12095,verse,9,4,ordinary
+12151,verse,9,5,ordinary
+12191,verse,9,6,ordinary
+12256,verse,9,7,ordinary
+12332,verse,9,8,ordinary
+12368,verse,9,9,ordinary
+12429,verse,9,10,ordinary
+12529,verse,9,11,ordinary
+12594,verse,9,12,ordinary
+12647,verse,9,13,ordinary
+12695,chapter,10,,ordinary
+12696,verse,10,1,ordinary
+12732,verse,10,2,ordinary
+12812,verse,10,3,ordinary
+12921,verse,10,4,ordinary
+12977,verse,10,5,ordinary
+13039,verse,10,6,ordinary
+13158,verse,10,7,ordinary
+13191,verse,10,8,ordinary
+13257,verse,10,9,ordinary
+13338,verse,10,10,ordinary
+13375,verse,10,11,ordinary
+13431,verse,10,12,ordinary
+13471,verse,10,13,ordinary
+13513,verse,10,14,ordinary
+13586,verse,10,15,ordinary
+13628,verse,10,16,ordinary
+13740,verse,10,17,ordinary
+13806,verse,10,18,ordinary
+13908,verse,10,19,ordinary
+13993,chapter,11,,ordinary
+13994,verse,11,1,ordinary
+14100,verse,11,2,ordinary
+14206,verse,11,3,ordinary
+14256,verse,11,4,ordinary
+14337,verse,11,5,ordinary
+14380,verse,11,6,ordinary
+14418,verse,11,7,ordinary
+14508,verse,11,8,ordinary
+14585,verse,11,9,ordinary
+14634,verse,11,10,ordinary
+14698,verse,11,11,ordinary
+14850,verse,11,12,ordinary
+14925,verse,11,13,ordinary
+15030,verse,11,14,ordinary
+15065,verse,11,15,ordinary
+15132,verse,11,16,ordinary
+15195,verse,11,17,ordinary
+15272,verse,11,18,ordinary
+15304,verse,11,19,ordinary
+15344,verse,11,20,ordinary
+15409,verse,11,21,ordinary
+15543,verse,11,22,ordinary
+15681,verse,11,23,ordinary
+15742,verse,11,24,ordinary
+15810,verse,11,25,ordinary
+15894,verse,11,26,ordinary
+15923,verse,11,27,ordinary
+15983,chapter,12,,ordinary
+15984,verse,12,1,ordinary
+16045,verse,12,2,ordinary
+16058,verse,12,3,ordinary
+16169,verse,12,4,ordinary
+16259,verse,12,5,ordinary
+16315,verse,12,6,ordinary
+16342,verse,12,7,ordinary
+16406,verse,12,8,ordinary
+16480,verse,12,9,ordinary
+16559,verse,12,10,ordinary
+16606,verse,12,11,ordinary
+16663,verse,12,12,ordinary
+16699,verse,12,13,ordinary
+16742,verse,12,14,ordinary
+16790,verse,12,15,ordinary
+16832,verse,12,16,ordinary
+16876,verse,12,17,ordinary
+16927,verse,12,18,ordinary
+17050,verse,12,19,ordinary
+17108,verse,12,20,ordinary
+17170,verse,12,21,ordinary
+17250,verse,12,22,ordinary
+17299,verse,12,23,ordinary
+17359,verse,12,24,ordinary
+17415,verse,12,25,ordinary
+17462,verse,12,26,ordinary
+17488,verse,12,27,ordinary
+17519,verse,12,28,ordinary
+17578,verse,12,29,ordinary
+17605,verse,12,30,ordinary
+17667,verse,12,31,ordinary
+17776,chapter,13,,ordinary
+17777,verse,13,1,ordinary
+17815,verse,13,2,ordinary
+17871,verse,13,3,ordinary
+17916,verse,13,4,ordinary
+17994,verse,13,5,ordinary
+18085,verse,13,6,ordinary
+18164,verse,13,7,ordinary
+18211,verse,13,8,ordinary
+18265,verse,13,9,ordinary
+18331,verse,13,10,ordinary
+18398,verse,13,11,ordinary
+18440,verse,13,12,ordinary
+18487,verse,13,13,ordinary
+18558,verse,13,14,ordinary
+18600,verse,13,15,ordinary
+18676,verse,13,16,ordinary
+18769,verse,13,17,ordinary
+18827,verse,13,18,ordinary
+18912,verse,13,19,ordinary
+18977,verse,13,20,ordinary
+19077,verse,13,21,ordinary
+19139,verse,13,22,ordinary
+19203,verse,13,23,ordinary
+19265,verse,13,24,ordinary
+19317,verse,13,25,ordinary
+19383,verse,13,26,ordinary
+19431,verse,13,27,ordinary
+19485,verse,13,28,ordinary
+19597,verse,13,29,ordinary
+19672,verse,13,30,ordinary
+19735,verse,13,31,ordinary
+19786,verse,13,32,ordinary
+19895,verse,13,33,ordinary
+19951,verse,13,34,ordinary
+20078,verse,13,35,ordinary
+20113,verse,13,36,ordinary
+20177,verse,13,37,ordinary
+20275,verse,13,38,ordinary
+20313,verse,13,39,ordinary
+20370,chapter,14,,ordinary
+20371,verse,14,1,ordinary
+20399,verse,14,2,ordinary
+20476,verse,14,3,ordinary
+20522,verse,14,4,ordinary
+20568,verse,14,5,ordinary
+20604,verse,14,6,ordinary
+20675,verse,14,7,ordinary
+20786,verse,14,8,ordinary
+20819,verse,14,9,ordinary
+20871,verse,14,10,ordinary
+20922,verse,14,11,ordinary
+21053,verse,14,12,ordinary
+21079,verse,14,13,ordinary
+21144,verse,14,14,ordinary
+21219,verse,14,15,ordinary
+21309,verse,14,16,ordinary
+21372,verse,14,17,ordinary
+21489,verse,14,18,ordinary
+21554,verse,14,19,ordinary
+21704,verse,14,20,ordinary
+21815,verse,14,21,ordinary
+21863,verse,14,22,ordinary
+21946,verse,14,23,ordinary
+21981,verse,14,24,ordinary
+22033,verse,14,25,ordinary
+22110,verse,14,26,ordinary
+22193,verse,14,27,ordinary
+22335,verse,14,28,ordinary
+22381,verse,14,29,ordinary
+22424,verse,14,30,ordinary
+22606,verse,14,31,ordinary
+22647,verse,14,32,ordinary
+22766,verse,14,33,ordinary
+22847,chapter,15,,ordinary
+22848,verse,15,1,ordinary
+22881,verse,15,2,ordinary
+22985,verse,15,3,ordinary
+23030,verse,15,4,ordinary
+23099,verse,15,5,ordinary
+23138,verse,15,6,ordinary
+23187,verse,15,7,ordinary
+23239,verse,15,8,ordinary
+23291,verse,15,9,ordinary
+23317,verse,15,10,ordinary
+23373,verse,15,11,ordinary
+23414,verse,15,12,ordinary
+23559,verse,15,13,ordinary
+23589,verse,15,14,ordinary
+23668,verse,15,15,ordinary
+23707,verse,15,16,ordinary
+23765,verse,15,17,ordinary
+23796,verse,15,18,ordinary
+23962,verse,15,19,ordinary
+24037,verse,15,20,ordinary
+24175,verse,15,21,ordinary
+24255,verse,15,22,ordinary
+24334,verse,15,23,ordinary
+24425,verse,15,24,ordinary
+24508,verse,15,25,ordinary
+24566,verse,15,26,ordinary
+24606,verse,15,27,ordinary
+24669,verse,15,28,ordinary
+24727,verse,15,29,ordinary
+24757,verse,15,30,ordinary
+24858,verse,15,31,ordinary
+24920,verse,15,32,ordinary
+25045,verse,15,33,ordinary
+25079,verse,15,34,ordinary
+25210,verse,15,35,ordinary
+25269,verse,15,36,ordinary
+25369,verse,15,37,ordinary
+25411,chapter,16,,ordinary
+25412,verse,16,1,ordinary
+25510,verse,16,2,ordinary
+25612,verse,16,3,ordinary
+25664,verse,16,4,ordinary
+25722,verse,16,5,ordinary
+25790,verse,16,6,ordinary
+25841,verse,16,7,ordinary
+25872,verse,16,8,ordinary
+25951,verse,16,9,ordinary
+26005,verse,16,10,ordinary
+26097,verse,16,11,ordinary
+26192,verse,16,12,ordinary
+26236,verse,16,13,ordinary
+26304,verse,16,14,ordinary
+26334,verse,16,15,ordinary
+26365,verse,16,16,ordinary
+26413,verse,16,17,ordinary
+26455,verse,16,18,ordinary
+26513,verse,16,19,ordinary
+26556,verse,16,20,ordinary
+26578,verse,16,21,ordinary
+26639,verse,16,22,ordinary
+26686,verse,16,23,ordinary
+26744,chapter,17,,ordinary
+26745,verse,17,1,ordinary
+26789,verse,17,2,ordinary
+26833,verse,17,3,ordinary
+26905,verse,17,4,ordinary
+26931,verse,17,5,ordinary
+26970,verse,17,6,ordinary
+27040,verse,17,7,ordinary
+27069,verse,17,8,ordinary
+27166,verse,17,9,ordinary
+27259,verse,17,10,ordinary
+27323,verse,17,11,ordinary
+27402,verse,17,12,ordinary
+27496,verse,17,13,ordinary
+27571,verse,17,14,ordinary
+27655,verse,17,15,ordinary
+27718,verse,17,16,ordinary
+27813,verse,17,17,ordinary
+27896,verse,17,18,ordinary
+27981,verse,17,19,ordinary
+28044,verse,17,20,ordinary
+28129,verse,17,21,ordinary
+28199,verse,17,22,ordinary
+28275,verse,17,23,ordinary
+28367,verse,17,24,ordinary
+28415,verse,17,25,ordinary
+28523,verse,17,26,ordinary
+28550,verse,17,27,ordinary
+28678,verse,17,28,ordinary
+28749,verse,17,29,ordinary
+28854,chapter,18,,ordinary
+28855,verse,18,1,ordinary
+28887,verse,18,2,ordinary
+28992,verse,18,3,ordinary
+29127,verse,18,4,ordinary
+29213,verse,18,5,ordinary
+29295,verse,18,6,ordinary
+29334,verse,18,7,ordinary
+29383,verse,18,8,ordinary
+29448,verse,18,9,ordinary
+29568,verse,18,10,ordinary
+29603,verse,18,11,ordinary
+29669,verse,18,12,ordinary
+29805,verse,18,13,ordinary
+29848,verse,18,14,ordinary
+29934,verse,18,15,ordinary
+29966,verse,18,16,ordinary
+30006,verse,18,17,ordinary
+30073,verse,18,18,ordinary
+30194,verse,18,19,ordinary
+30234,verse,18,20,ordinary
+30290,verse,18,21,ordinary
+30326,verse,18,22,ordinary
+30413,verse,18,23,ordinary
+30469,verse,18,24,ordinary
+30537,verse,18,25,ordinary
+30593,verse,18,26,ordinary
+30639,verse,18,27,ordinary
+30698,verse,18,28,ordinary
+30794,verse,18,29,ordinary
+30881,verse,18,30,ordinary
+30912,verse,18,31,ordinary
+30972,verse,18,32,ordinary
+31044,chapter,19,,complex heading
+31045,verse,19,1,complex heading
+31132,verse,19,2,complex heading
+31160,verse,19,3,complex heading
+31204,verse,19,4,complex heading
+31278,verse,19,5,complex heading
+31323,verse,19,6,complex heading
+31392,verse,19,7,complex heading
+31501,verse,19,8,complex heading
+31637,verse,19,9,complex heading
+31720,verse,19,10,complex heading
+31789,verse,19,11,complex heading
+31871,verse,19,12,complex heading
+31940,verse,19,13,complex heading
+32006,verse,19,14,complex heading
+32067,verse,19,15,complex heading
+32111,verse,19,16,complex heading
+32173,verse,19,17,complex heading
+32216,verse,19,18,complex heading
+32276,verse,19,19,complex heading
+32353,verse,19,20,complex heading
+32432,verse,19,21,complex heading
+32479,verse,19,22,complex heading
+32518,verse,19,23,complex heading
+32618,verse,19,24,complex heading
+32640,verse,19,25,complex heading
+32755,verse,19,26,complex heading
+32801,verse,19,27,complex heading
+32868,verse,19,28,complex heading
+32949,verse,19,29,complex heading
+33037,verse,19,30,complex heading
+33081,verse,19,31,complex heading
+33123,verse,19,32,complex heading
+33184,verse,19,33,complex heading
+33241,verse,19,34,complex heading
+33298,verse,19,35,complex heading
+33337,verse,19,36,complex heading
+33446,verse,19,37,complex heading
+33487,verse,19,38,complex heading
+33585,verse,19,39,complex heading
+33650,verse,19,40,complex heading
+33697,verse,19,41,complex heading
+33754,verse,19,42,complex heading
+33827,verse,19,43,complex heading
+33927,verse,19,44,complex heading
+34068,chapter,20,,ordinary
+34069,verse,20,1,ordinary
+34177,verse,20,2,ordinary
+34241,verse,20,3,ordinary
+34320,verse,20,4,ordinary
+34361,verse,20,5,ordinary
+34404,verse,20,6,ordinary
+34495,verse,20,7,ordinary
+34572,verse,20,8,ordinary
+34738,verse,20,9,ordinary
+34812,verse,20,10,ordinary
+34930,verse,20,11,ordinary
+35018,verse,20,12,ordinary
+35140,verse,20,13,ordinary
+35199,verse,20,14,ordinary
+35278,verse,20,15,ordinary
+35397,verse,20,16,ordinary
+35437,verse,20,17,ordinary
+35500,verse,20,18,ordinary
+35620,verse,20,19,ordinary
+35671,verse,20,20,ordinary
+35707,verse,20,21,ordinary
+35800,verse,20,22,ordinary
+35935,verse,20,23,ordinary
+36013,verse,20,24,ordinary
+36066,verse,20,25,ordinary
+36092,verse,20,26,ordinary
+36125,chapter,21,,ordinary
+36126,verse,21,1,ordinary
+36222,verse,21,2,ordinary
+36343,verse,21,3,ordinary
+36371,verse,21,4,ordinary
+36441,verse,21,5,ordinary
+36496,verse,21,6,ordinary
+36566,verse,21,7,ordinary
+36623,verse,21,8,ordinary
+36733,verse,21,9,ordinary
+36806,verse,21,10,ordinary
+36917,verse,21,11,ordinary
+36996,verse,21,12,ordinary
+37097,verse,21,13,ordinary
+37131,verse,21,14,ordinary
+37225,verse,21,15,ordinary
+37271,verse,21,16,ordinary
+37376,verse,21,17,ordinary
+37456,verse,21,18,ordinary
+37553,verse,21,19,ordinary
+37667,verse,21,20,ordinary
+37745,verse,21,21,ordinary
+37772,verse,21,22,ordinary
+37841,chapter,22,,ordinary
+37842,verse,22,1,ordinary
+37878,verse,22,2,ordinary
+37920,verse,22,3,ordinary
+37981,verse,22,4,ordinary
+37999,verse,22,5,ordinary
+38020,verse,22,6,ordinary
+38037,verse,22,7,ordinary
+38089,verse,22,8,ordinary
+38132,verse,22,9,ordinary
+38161,verse,22,10,ordinary
+38181,verse,22,11,ordinary
+38207,verse,22,12,ordinary
+38241,verse,22,13,ordinary
+38264,verse,22,14,ordinary
+38279,verse,22,15,ordinary
+38306,verse,22,16,ordinary
+38344,verse,22,17,ordinary
+38364,verse,22,18,ordinary
+38392,verse,22,19,ordinary
+38410,verse,22,20,ordinary
+38435,verse,22,21,ordinary
+38461,verse,22,22,ordinary
+38484,verse,22,23,ordinary
+38522,verse,22,24,ordinary
+38543,verse,22,25,ordinary
+38573,verse,22,26,ordinary
+38605,verse,22,27,ordinary
+38621,verse,22,28,ordinary
+38648,verse,22,29,ordinary
+38690,verse,22,30,ordinary
+38713,verse,22,31,ordinary
+38756,verse,22,32,ordinary
+38783,verse,22,33,ordinary
+38813,verse,22,34,ordinary
+38840,verse,22,35,ordinary
+38870,verse,22,36,ordinary
+38910,verse,22,37,ordinary
+38956,verse,22,38,ordinary
+38984,verse,22,39,ordinary
+39010,verse,22,40,ordinary
+39048,verse,22,41,ordinary
+39099,verse,22,42,ordinary
+39133,verse,22,43,ordinary
+39177,verse,22,44,ordinary
+39233,verse,22,45,ordinary
+39266,verse,22,46,ordinary
+39285,verse,22,47,ordinary
+39322,verse,22,48,ordinary
+39348,verse,22,49,ordinary
+39397,verse,22,50,ordinary
+39425,verse,22,51,ordinary
+39472,chapter,23,,ordinary
+39473,verse,23,1,ordinary
+39531,verse,23,2,ordinary
+39558,verse,23,3,ordinary
+39614,verse,23,4,ordinary
+39693,verse,23,5,ordinary
+39798,verse,23,6,ordinary
+39844,verse,23,7,ordinary
+39923,verse,23,8,ordinary
+40021,verse,23,9,ordinary
+40129,verse,23,10,ordinary
+40206,verse,23,11,ordinary
+40325,verse,23,12,ordinary
+40353,verse,23,13,ordinary
+40468,verse,23,14,ordinary
+40523,verse,23,15,ordinary
+40577,verse,23,16,ordinary
+40653,verse,23,17,ordinary
+40709,verse,23,18,ordinary
+40795,verse,23,19,ordinary
+40840,verse,23,20,ordinary
+40931,verse,23,21,ordinary
+41008,verse,23,22,ordinary
+41045,verse,23,23,ordinary
+41108,verse,23,24,ordinary
+41148,verse,23,25,ordinary
+41189,verse,23,26,complex heading
+41265,verse,23,27,ordinary
+41317,verse,23,28,ordinary
+41387,verse,23,29,ordinary
+41479,verse,23,30,ordinary
+41521,verse,23,31,ordinary
+41583,verse,23,32,ordinary
+41721,verse,23,33,ordinary
+41785,verse,23,34,ordinary
+41873,verse,23,35,ordinary
+41934,verse,23,36,ordinary
+41999,verse,23,37,ordinary
+42078,verse,23,38,ordinary
+42148,verse,23,39,ordinary
+42177,chapter,40,,special unit
+42189,chapter,41,,special unit
+42202,chapter,24,,ordinary
+42203,verse,24,1,ordinary
+42258,verse,24,2,ordinary
+42339,verse,24,3,ordinary
+42412,verse,24,4,ordinary
+42464,verse,24,5,ordinary
+42521,verse,24,6,ordinary
+42623,verse,24,7,ordinary
+42695,verse,24,8,ordinary
+42727,verse,24,9,ordinary
+42789,verse,24,10,ordinary
+42886,verse,24,11,ordinary
+42922,verse,24,12,ordinary
+42981,verse,24,13,ordinary
+43123,verse,24,14,ordinary
+43211,verse,24,15,complex heading
+43231,verse,24,15,ordinary
+43319,verse,24,16,ordinary
+43432,verse,24,17,ordinary
+43537,verse,24,18,ordinary
+43596,verse,24,19,ordinary
+43623,verse,24,20,complex heading
+43666,verse,24,21,complex heading
+43730,verse,24,22,ordinary
+43824,verse,24,23,ordinary
+43881,verse,24,24,ordinary
+43954,verse,24,25,ordinary

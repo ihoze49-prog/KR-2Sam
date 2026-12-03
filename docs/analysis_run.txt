@@ -1,0 +1,15 @@
+PASS: position counts, validation counts, lexical counts and alignment checks.
+Position flags SHA-256: 1b7fa55166feb503fc6d7b51ea1335b17a2caeae76685d740719a603c5dcd894
+Full-book change-point maxima:
+strict4 all none weighted_score 9:7 54.167395
+strict4 all none log_likelihood_score 9:7 513.847691
+relax4 all none weighted_score 9:12 60.430581
+relax4 all none log_likelihood_score 9:7 481.244607
+screen4 all none weighted_score 9:11 5.393416
+screen4 all none log_likelihood_score 9:7 144.681556
+screen3 all none weighted_score 9:7 6.156332
+screen3 all none log_likelihood_score 9:7 141.644734
+strict4 full5 none weighted_score 10:10 5.773014
+strict4 full5 none log_likelihood_score 10:10 43.251978
+strict4 all eight_ch9_name_positions weighted_score 9:13 54.735875
+strict4 all eight_ch9_name_positions log_likelihood_score 9:12 517.144386

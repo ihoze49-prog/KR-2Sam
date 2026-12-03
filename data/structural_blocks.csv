@@ -1,0 +1,645 @@
+block_id,chapter,verse_span,manuscript,operation,declared_length,original_records,new_records,original_word_records,new_word_records,original_source_lines,new_source_lines,status,reason
+G0001,1,2,19,~,1,0,1,0,1,,92,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0002,1,2,108,~,1,0,1,0,1,,92,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0003,1,5–6,82,>,18,18,0,17,0,"279, 280, 281, 282, 284, 285, 286, 287, 288, 289, 290, 292, 293, 294, 295, 296, 298, 303",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0004,1,6,93,+,4,0,4,0,4,,"330, 331, 332, 333",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0005,1,11,19,>,4,4,0,4,0,"569, 571, 573, 575",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0006,1,11,108,>,4,4,0,4,0,"569, 571, 573, 575",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0007,1,11,82,>,4,4,0,4,0,"569, 571, 573, 575",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0008,1,11,127,>,4,4,0,4,0,"569, 571, 573, 575",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0009,1,11,93,>,4,4,0,4,0,"569, 571, 573, 575",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0010,1,26,93,~,3,3,3,3,3,"1276, 1277, 1280","1283, 1284, 1285",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0011,1,26,19,~,1,1,1,1,1,1280,1285,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0012,1,26,108,~,1,1,1,1,1,1280,1285,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0013,1,26,127,~,1,1,1,1,1,1280,1285,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0014,2,2,19,>,6,6,0,6,0,"1389, 1390, 1391, 1392, 1395, 1396",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0015,2,13,19,~,4,4,4,4,4,"2016, 2017, 2018, 2019","2029, 2030, 2031, 2032",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0016,2,13,108,~,4,4,4,4,4,"2016, 2017, 2018, 2019","2029, 2030, 2031, 2032",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0017,2,13,82,~,4,4,4,4,4,"2016, 2017, 2018, 2019","2029, 2030, 2031, 2032",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0018,2,13,127,~,4,4,4,4,4,"2016, 2017, 2018, 2019","2029, 2030, 2031, 2032",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0019,2,13,93,~,4,4,4,4,4,"2016, 2017, 2018, 2019","2029, 2030, 2031, 2032",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0020,2,13,19,>,5,5,0,5,0,"2059, 2061, 2063, 2065, 2068",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0021,2,13,108,>,5,5,0,5,0,"2059, 2061, 2063, 2065, 2068",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0022,2,13,82,>,5,5,0,5,0,"2059, 2061, 2063, 2065, 2068",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0023,2,13,127,>,5,5,0,5,0,"2059, 2061, 2063, 2065, 2068",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0024,2,13,93,~,1,3,3,3,3,"2059, 2061, 2063","2073, 2074, 2075",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0025,2,13,19,~,3,3,3,3,3,"2078, 2080, 2082","2086, 2087, 2088",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0026,2,13,108,~,3,3,3,3,3,"2078, 2080, 2082","2086, 2087, 2088",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0027,2,13,82,~,3,3,3,3,3,"2078, 2080, 2082","2086, 2087, 2088",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0028,2,13,127,~,3,3,3,3,3,"2078, 2080, 2082","2086, 2087, 2088",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0029,2,13,93,~,3,3,3,3,3,"2078, 2080, 2082","2086, 2087, 2088",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0030,2,15,19,~,1,1,1,1,1,2151,2138,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0031,2,15,108,~,1,1,1,1,1,2151,2138,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0032,2,15,82,~,1,1,1,1,1,2151,2138,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0033,2,15,127,~,1,1,1,1,1,2151,2138,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0034,2,15,93,~,1,1,1,1,1,2151,2138,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0035,2,22,19,~,1,1,1,1,1,2511,2518,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0036,2,22,108,~,1,1,1,1,1,2511,2518,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0037,2,22,82,~,1,1,1,1,1,2511,2518,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0038,2,22,127,~,1,1,1,1,1,2511,2518,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0039,3,2,19,~,1,1,1,1,1,3261,3270,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0040,3,2,108,~,1,1,1,1,1,3261,3270,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0041,3,2,82,~,1,1,1,1,1,3261,3270,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0042,3,2,127,~,1,1,1,1,1,3261,3270,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0043,3,2,93,~,1,1,1,1,1,3261,3270,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0044,3,8,19,~,2,1,2,1,2,3647,"3658, 3659",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0045,3,8,108,~,2,1,2,1,2,3647,"3658, 3659",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0046,3,8,82,~,2,1,2,1,2,3647,"3658, 3659",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0047,3,8,127,~,2,1,2,1,2,3647,"3658, 3659",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0048,3,8,93,~,2,1,2,1,2,3647,"3658, 3659",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0049,3,16,19,~,2,2,2,2,2,"4115, 4116","4120, 4121",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0050,3,16,108,~,2,2,2,2,2,"4115, 4116","4120, 4121",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0051,3,19,82,>,4,4,0,4,0,"4286, 4288, 4289, 4290",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0052,3,19,127,>,4,4,0,4,0,"4286, 4288, 4289, 4290",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0053,3,19,93,>,4,4,0,4,0,"4286, 4288, 4289, 4290",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0054,3,20,93,~,2,2,2,2,2,"4308, 4309","4316, 4317",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0055,3,25,19,~,1,1,1,1,1,4668,4676,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0056,3,25,108,~,1,1,1,1,1,4668,4676,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0057,3,25,82,~,1,1,1,1,1,4668,4676,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0058,3,25,127,~,1,1,1,1,1,4668,4676,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0059,3,25,93,~,1,1,1,1,1,4668,4676,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0060,3,25,19,~,3,3,3,3,3,"4669, 4670, 4671","4673, 4674, 4675",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0061,3,25,108,~,3,3,3,3,3,"4669, 4670, 4671","4673, 4674, 4675",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0062,3,25,82,~,3,3,3,3,3,"4669, 4670, 4671","4673, 4674, 4675",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0063,3,25,127,~,3,3,3,3,3,"4669, 4670, 4671","4673, 4674, 4675",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0064,3,25,93,~,3,3,3,3,3,"4669, 4670, 4671","4673, 4674, 4675",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0065,3,34,82,~,1,1,0,1,0,5166,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0066,3,34,127,~,1,1,0,1,0,5166,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0067,3,35,108,~,1,1,0,1,0,5177,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0068,3,35,82,~,1,1,0,1,0,5177,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0069,3,35,127,~,1,1,0,1,0,5177,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0070,3,35,93,~,1,1,0,1,0,5177,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0071,3,36,19,~,1,0,1,0,1,,5245,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0072,3,36,108,~,1,0,1,0,1,,5245,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0073,3,36,82,~,1,0,1,0,1,,5245,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0074,3,36,127,~,1,0,1,0,1,,5245,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0075,3,36,93,~,1,0,1,0,1,,5245,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0076,4,2,19,~,1,1,1,1,1,5518,5521,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0077,4,2,108,~,1,1,1,1,1,5518,5521,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0078,4,2,82,~,1,1,1,1,1,5518,5521,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0079,4,2,127,~,1,1,1,1,1,5518,5521,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0080,4,2,93,~,1,1,1,1,1,5518,5521,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0081,4,11,19,~,4,4,4,4,4,"6140, 6141, 6142, 6143","6149, 6150, 6151, 6152",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0082,4,11,108,~,4,4,4,4,4,"6140, 6141, 6142, 6143","6149, 6150, 6151, 6152",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0083,4,11,82,~,4,4,4,4,4,"6140, 6141, 6142, 6143","6149, 6150, 6151, 6152",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0084,4,11,127,~,4,4,4,4,4,"6140, 6141, 6142, 6143","6149, 6150, 6151, 6152",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0085,4,11,93,~,4,4,4,4,4,"6140, 6141, 6142, 6143","6149, 6150, 6151, 6152",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0086,5,1,19,~,5,5,5,5,5,"6289, 6293, 6297, 6301, 6305","6315, 6316, 6317, 6318, 6319",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0087,5,1,108,~,5,5,5,5,5,"6289, 6293, 6297, 6301, 6305","6315, 6316, 6317, 6318, 6319",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0088,5,1,82,~,5,5,5,5,5,"6289, 6293, 6297, 6301, 6305","6315, 6316, 6317, 6318, 6319",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0089,5,1,127,~,5,5,5,5,5,"6289, 6293, 6297, 6301, 6305","6315, 6316, 6317, 6318, 6319",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0090,5,1,93,~,5,5,5,5,5,"6289, 6293, 6297, 6301, 6305","6315, 6316, 6317, 6318, 6319",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0091,5,3,19,~,3,3,3,3,3,"6410, 6411, 6412","6419, 6420, 6421",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0092,5,3,108,~,3,3,3,3,3,"6410, 6411, 6412","6419, 6420, 6421",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0093,5,3,82,~,3,3,3,3,3,"6410, 6411, 6412","6419, 6420, 6421",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0094,5,3,127,~,3,3,3,3,3,"6410, 6411, 6412","6419, 6420, 6421",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0095,5,3,93,~,3,3,3,3,3,"6410, 6411, 6412","6419, 6420, 6421",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0096,5,5,19,~,1,6,6,6,6,"6484, 6485, 6486, 6487, 6488, 6522","6508, 6509, 6511, 6513, 6514, 6536",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0097,5,5,108,~,1,6,6,6,6,"6484, 6485, 6486, 6487, 6488, 6522","6508, 6509, 6511, 6513, 6514, 6536",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0098,5,5,82,~,1,5,5,5,5,"6484, 6485, 6486, 6487, 6488","6508, 6509, 6511, 6513, 6514",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0099,5,5,127,~,1,6,6,6,6,"6484, 6485, 6486, 6487, 6488, 6522","6508, 6509, 6511, 6513, 6514, 6536",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0100,5,5,93,~,1,6,6,6,6,"6484, 6485, 6486, 6487, 6488, 6522","6508, 6509, 6511, 6513, 6514, 6536",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0101,5,5,82,>,5,5,0,5,0,"6516, 6517, 6520, 6521, 6522",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0102,5,6,19,~,2,2,2,2,2,"6611, 6613","6622, 6623",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0103,5,6,108,~,2,2,2,2,2,"6611, 6613","6622, 6623",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0104,5,6,127,~,2,2,2,2,2,"6611, 6613","6622, 6623",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0105,5,6,93,~,2,2,2,2,2,"6611, 6613","6622, 6623",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0106,5,6,19,~,1,1,1,1,1,6615,6621,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0107,5,6,108,~,1,1,1,1,1,6615,6621,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0108,5,6,127,~,1,1,1,1,1,6615,6621,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0109,5,6,93,~,1,1,1,1,1,6615,6621,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0110,5,12,19,>,12,12,0,11,0,"6945, 6946, 6947, 6949, 6955, 6958, 6961, 6962, 6965, 6967, 6969, 6972",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0111,5,21,19,+,7,0,1,0,1,,7586,unresolved,span count or continuity mismatch; linking needed
+G0112,5,21,19,+,7,0,2,0,2,,"7589, 7590",unresolved,span count or continuity mismatch; linking needed
+G0113,5,21,19,+,7,0,1,0,1,,7593,unresolved,span count or continuity mismatch; linking needed
+G0114,5,21,19,+,7,0,3,0,3,,"7596, 7597, 7598",unresolved,span count or continuity mismatch; linking needed
+G0115,5,21,108,+,7,0,1,0,1,,7586,unresolved,span count or continuity mismatch; linking needed
+G0116,5,21,108,+,7,0,2,0,2,,"7589, 7590",unresolved,span count or continuity mismatch; linking needed
+G0117,5,21,108,+,7,0,1,0,1,,7593,unresolved,span count or continuity mismatch; linking needed
+G0118,5,21,108,+,7,0,3,0,3,,"7596, 7597, 7598",unresolved,span count or continuity mismatch; linking needed
+G0119,5,21,82,+,7,0,1,0,1,,7586,unresolved,span count or continuity mismatch; linking needed
+G0120,5,21,82,+,7,0,2,0,2,,"7589, 7590",unresolved,span count or continuity mismatch; linking needed
+G0121,5,21,82,+,7,0,1,0,1,,7593,unresolved,span count or continuity mismatch; linking needed
+G0122,5,21,82,+,7,0,3,0,3,,"7596, 7597, 7598",unresolved,span count or continuity mismatch; linking needed
+G0123,5,21,127,+,7,0,1,0,1,,7586,unresolved,span count or continuity mismatch; linking needed
+G0124,5,21,127,+,7,0,2,0,2,,"7589, 7590",unresolved,span count or continuity mismatch; linking needed
+G0125,5,21,127,+,7,0,1,0,1,,7593,unresolved,span count or continuity mismatch; linking needed
+G0126,5,21,127,+,7,0,3,0,3,,"7596, 7597, 7598",unresolved,span count or continuity mismatch; linking needed
+G0127,5,21,93,+,7,0,1,0,1,,7586,unresolved,span count or continuity mismatch; linking needed
+G0128,5,21,93,+,7,0,2,0,2,,"7589, 7590",unresolved,span count or continuity mismatch; linking needed
+G0129,5,21,93,+,7,0,1,0,1,,7594,unresolved,span count or continuity mismatch; linking needed
+G0130,5,21,93,+,7,0,3,0,3,,"7596, 7597, 7598",unresolved,span count or continuity mismatch; linking needed
+G0131,6,9,19,+,6,0,6,0,6,,"8336, 8337, 8338, 8339, 8340, 8341",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0132,6,9,108,+,6,0,6,0,6,,"8336, 8337, 8338, 8339, 8340, 8341",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0133,6,9,82,+,6,0,5,0,5,,"8336, 8337, 8338, 8339, 8340",unresolved,span count or continuity mismatch; linking needed
+G0134,6,9,82,+,6,0,1,0,1,,8342,unresolved,span count or continuity mismatch; linking needed
+G0135,6,9,127,+,6,0,6,0,6,,"8336, 8337, 8338, 8339, 8340, 8341",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0136,6,9,93,+,6,0,5,0,5,,"8336, 8337, 8338, 8339, 8340",unresolved,span count or continuity mismatch; linking needed
+G0137,6,9,93,+,6,0,1,0,1,,8342,unresolved,span count or continuity mismatch; linking needed
+G0138,6,10,93,>,4,4,0,4,0,"8370, 8371, 8376, 8377",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0139,6,12,108,+,10,0,5,0,5,,"8531, 8532, 8533, 8534, 8535",unresolved,span count or continuity mismatch; linking needed
+G0140,6,12,108,+,10,0,5,0,5,,"8541, 8542, 8543, 8544, 8545",unresolved,span count or continuity mismatch; linking needed
+G0141,6,12,82,+,10,0,5,0,5,,"8531, 8532, 8533, 8534, 8535",unresolved,span count or continuity mismatch; linking needed
+G0142,6,12,82,+,10,0,5,0,5,,"8541, 8542, 8543, 8544, 8545",unresolved,span count or continuity mismatch; linking needed
+G0143,6,12,127,+,10,0,5,0,5,,"8531, 8532, 8533, 8534, 8535",unresolved,span count or continuity mismatch; linking needed
+G0144,6,12,127,+,10,0,5,0,5,,"8541, 8542, 8543, 8544, 8545",unresolved,span count or continuity mismatch; linking needed
+G0145,6,12,93,+,10,0,5,0,5,,"8531, 8532, 8533, 8534, 8535",unresolved,span count or continuity mismatch; linking needed
+G0146,6,12,93,+,10,0,5,0,5,,"8541, 8542, 8543, 8544, 8545",unresolved,span count or continuity mismatch; linking needed
+G0147,6,12,19,+,15,0,15,0,15,,"8531, 8532, 8533, 8534, 8535, 8536, 8537, 8538, 8539, 8540, 8541, 8542, 8543, 8544, 8545",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0148,6,19,19,~,6,6,6,6,6,"8884, 8886, 8888, 8890, 8892, 8893","8901, 8902, 8903, 8904, 8905, 8906",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0149,6,19,108,~,6,5,6,5,6,"8884, 8886, 8888, 8890, 8892","8901, 8902, 8903, 8904, 8905, 8906",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0150,6,19,82,~,6,5,6,5,6,"8884, 8886, 8888, 8890, 8892","8901, 8902, 8903, 8904, 8905, 8906",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0151,6,19,127,~,6,5,6,5,6,"8884, 8886, 8888, 8890, 8892","8901, 8902, 8903, 8904, 8905, 8906",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0152,6,19,93,~,6,5,6,5,6,"8884, 8886, 8888, 8890, 8892","8901, 8902, 8903, 8904, 8905, 8906",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0153,6,20,19,>,8,8,0,7,0,"8947, 8948, 8951, 8954, 8956, 8957, 8958, 8959",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0154,6,20,108,~,1,1,1,1,1,9014,9023,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0155,6,20,82,~,1,1,1,1,1,9014,9023,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0156,6,20,127,~,1,1,1,1,1,9014,9023,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0157,6,20,93,~,1,1,1,1,1,9014,9023,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0158,6,20,19,~,1,0,1,0,1,,9022,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0159,7,20,19,~,1,1,1,1,1,10047,10051,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0160,7,20,108,~,1,1,1,1,1,10047,10051,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0161,7,20,82,~,1,1,1,1,1,10047,10051,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0162,7,20,127,~,1,1,1,1,1,10047,10051,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0163,7,20,93,~,1,1,1,1,1,10047,10051,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0164,7,21,19,+<,5,0,5,0,5,,"10067, 10068, 10069, 10070, 10071",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0165,7,21,108,+<,5,0,5,0,5,,"10067, 10068, 10069, 10070, 10071",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0166,7,21,82,+<,5,0,5,0,5,,"10067, 10068, 10069, 10070, 10071",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0167,7,21,127,+<,5,0,5,0,5,,"10067, 10068, 10069, 10070, 10071",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0168,7,21,93,+<,5,0,5,0,5,,"10067, 10068, 10069, 10070, 10071",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0169,7,26,82,+,20,0,2,0,2,,"10410, 10411",unresolved,span count or continuity mismatch; linking needed
+G0170,7,26,82,+,20,0,2,0,2,,"10414, 10415",unresolved,span count or continuity mismatch; linking needed
+G0171,7,26,82,+,20,0,1,0,1,,10417,unresolved,span count or continuity mismatch; linking needed
+G0172,7,26,82,+,20,0,4,0,4,,"10419, 10420, 10421, 10422",unresolved,span count or continuity mismatch; linking needed
+G0173,7,26,82,+,20,0,3,0,3,,"10424, 10425, 10426",unresolved,span count or continuity mismatch; linking needed
+G0174,7,26,82,+,20,0,8,0,8,,"10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435",unresolved,span count or continuity mismatch; linking needed
+G0175,7,26,19,+,19,0,1,0,1,,10411,unresolved,span count or continuity mismatch; linking needed
+G0176,7,26,19,+,19,0,2,0,2,,"10414, 10415",unresolved,span count or continuity mismatch; linking needed
+G0177,7,26,19,+,19,0,1,0,1,,10417,unresolved,span count or continuity mismatch; linking needed
+G0178,7,26,19,+,19,0,4,0,4,,"10419, 10420, 10421, 10422",unresolved,span count or continuity mismatch; linking needed
+G0179,7,26,19,+,19,0,3,0,3,,"10424, 10425, 10426",unresolved,span count or continuity mismatch; linking needed
+G0180,7,26,19,+,19,0,8,0,8,,"10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435",unresolved,span count or continuity mismatch; linking needed
+G0181,7,26,108,+,19,0,1,0,1,,10411,unresolved,span count or continuity mismatch; linking needed
+G0182,7,26,108,+,19,0,2,0,2,,"10414, 10415",unresolved,span count or continuity mismatch; linking needed
+G0183,7,26,108,+,19,0,1,0,1,,10417,unresolved,span count or continuity mismatch; linking needed
+G0184,7,26,108,+,19,0,4,0,4,,"10419, 10420, 10421, 10422",unresolved,span count or continuity mismatch; linking needed
+G0185,7,26,108,+,19,0,3,0,3,,"10424, 10425, 10426",unresolved,span count or continuity mismatch; linking needed
+G0186,7,26,108,+,19,0,8,0,8,,"10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435",unresolved,span count or continuity mismatch; linking needed
+G0187,7,26,127,+,19,0,1,0,1,,10411,unresolved,span count or continuity mismatch; linking needed
+G0188,7,26,127,+,19,0,2,0,2,,"10414, 10415",unresolved,span count or continuity mismatch; linking needed
+G0189,7,26,127,+,19,0,1,0,1,,10417,unresolved,span count or continuity mismatch; linking needed
+G0190,7,26,127,+,19,0,4,0,4,,"10419, 10420, 10421, 10422",unresolved,span count or continuity mismatch; linking needed
+G0191,7,26,127,+,19,0,3,0,3,,"10424, 10425, 10426",unresolved,span count or continuity mismatch; linking needed
+G0192,7,26,127,+,19,0,8,0,8,,"10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435",unresolved,span count or continuity mismatch; linking needed
+G0193,7,26,93,+,19,0,1,0,1,,10411,unresolved,span count or continuity mismatch; linking needed
+G0194,7,26,93,+,19,0,2,0,2,,"10414, 10415",unresolved,span count or continuity mismatch; linking needed
+G0195,7,26,93,+,19,0,1,0,1,,10417,unresolved,span count or continuity mismatch; linking needed
+G0196,7,26,93,+,19,0,4,0,4,,"10419, 10420, 10421, 10422",unresolved,span count or continuity mismatch; linking needed
+G0197,7,26,93,+,19,0,3,0,3,,"10424, 10425, 10426",unresolved,span count or continuity mismatch; linking needed
+G0198,7,26,93,+,19,0,8,0,8,,"10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435",unresolved,span count or continuity mismatch; linking needed
+G0199,8,3,19,~,1,1,1,1,1,10873,10878,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0200,8,3,108,~,1,1,1,1,1,10873,10878,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0201,8,3,82,~,1,1,1,1,1,10873,10878,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0202,8,3,127,~,1,1,1,1,1,10873,10878,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0203,8,3,93,~,1,1,1,1,1,10873,10878,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0204,8,7,82,+,9,0,9,0,9,,"11111, 11112, 11113, 11114, 11115, 11116, 11117, 11118, 11119",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0205,8,7,127,+,9,0,9,0,9,,"11111, 11112, 11113, 11114, 11115, 11116, 11117, 11118, 11119",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0206,8,7,93,+,9,0,9,0,9,,"11111, 11112, 11113, 11114, 11115, 11116, 11117, 11118, 11119",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0207,8,7,19,+,7,0,7,0,7,,"11111, 11112, 11113, 11114, 11115, 11116, 11117",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0208,8,7,108,+,7,0,7,0,7,,"11111, 11112, 11113, 11114, 11115, 11116, 11117",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0209,9,2,19,~,2,2,2,2,2,"12006, 12007","12011, 12012",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0210,9,2,108,~,2,2,2,2,2,"12006, 12007","12011, 12012",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0211,9,2,82,~,2,2,2,2,2,"12006, 12007","12011, 12012",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0212,9,2,127,~,2,2,2,2,2,"12006, 12007","12011, 12012",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0213,9,2,93,~,2,2,2,2,2,"12006, 12007","12011, 12012",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0214,9,3,19,~,4,4,4,4,4,"12039, 12041, 12043, 12045","12052, 12053, 12054, 12055",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0215,9,3,108,~,4,4,4,4,4,"12039, 12041, 12043, 12045","12052, 12053, 12054, 12055",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0216,9,3,82,~,4,4,4,4,4,"12039, 12041, 12043, 12045","12052, 12053, 12054, 12055",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0217,9,3,127,~,4,4,4,4,4,"12039, 12041, 12043, 12045","12052, 12053, 12054, 12055",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0218,9,3,93,~,4,4,4,4,4,"12039, 12041, 12043, 12045","12052, 12053, 12054, 12055",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0219,9,3,19,~,1,2,2,2,2,"12076, 12080","12079, 12085",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0220,9,3,108,~,1,2,2,2,2,"12076, 12080","12079, 12085",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0221,9,3,82,~,1,2,2,2,2,"12076, 12080","12079, 12085",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0222,9,3,127,~,1,2,2,2,2,"12076, 12080","12079, 12085",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0223,9,3,93,~,1,2,2,2,2,"12076, 12080","12079, 12085",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0224,9,6,19,~,5,5,4,5,4,"12215, 12216, 12217, 12218, 12219","12226, 12227, 12228, 12229",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0225,9,6,108,~,5,5,4,5,4,"12215, 12216, 12217, 12218, 12219","12226, 12227, 12228, 12229",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0226,9,6,82,~,5,5,4,5,4,"12215, 12216, 12217, 12218, 12219","12226, 12227, 12228, 12229",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0227,9,6,127,~,5,5,4,5,4,"12215, 12216, 12217, 12218, 12219","12226, 12227, 12228, 12229",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0228,9,6,93,~,5,5,4,5,4,"12215, 12216, 12217, 12218, 12219","12226, 12227, 12228, 12229",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0229,9,7,19,~,2,2,2,2,2,"12273, 12274","12277, 12278",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0230,9,7,108,~,2,2,2,2,2,"12273, 12274","12277, 12278",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0231,9,7,82,~,2,2,2,2,2,"12273, 12274","12277, 12278",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0232,9,7,127,~,2,2,2,2,2,"12273, 12274","12277, 12278",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0233,9,7,93,~,2,2,2,2,2,"12273, 12274","12277, 12278",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0234,9,11,19,>,5,5,0,5,0,"12581, 12585, 12587, 12588, 12589",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0235,9,11,108,>,5,5,0,5,0,"12581, 12585, 12587, 12588, 12589",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0236,10,1,19,~,2,2,2,2,2,"12729, 12730","12714, 12715",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0237,10,1,108,~,2,2,2,2,2,"12729, 12730","12714, 12715",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0238,10,1,82,~,2,2,2,2,2,"12729, 12730","12714, 12715",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0239,10,1,127,~,2,2,2,2,2,"12729, 12730","12714, 12715",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0240,10,1,93,~,2,2,2,2,2,"12729, 12730","12714, 12715",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0241,10,2,19,~,2,2,2,2,2,"12762, 12764","12768, 12769",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0242,10,2,108,~,2,2,2,2,2,"12762, 12764","12768, 12769",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0243,10,2,82,~,2,2,2,2,2,"12762, 12764","12768, 12769",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0244,10,2,127,~,2,2,2,2,2,"12762, 12764","12768, 12769",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0245,10,2,93,~,2,2,2,2,2,"12762, 12764","12768, 12769",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0246,10,9,82,>,21,21,0,19,0,"13287, 13291, 13295, 13298, 13303, 13305, 13307, 13308, 13309, 13310, 13311, 13312, 13313, 13318, 13319, 13322, 13324, 13326, 13327, 13328, 13329",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0247,10,9,19,~,1,0,1,0,1,,13321,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0248,10,9,108,~,1,0,1,0,1,,13321,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0249,10,9,127,~,1,0,1,0,1,,13321,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0250,10,9,93,~,1,0,1,0,1,,13321,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0251,10,14,19,~,1,1,1,1,1,13569,13576,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0252,10,14,108,~,1,1,1,1,1,13569,13576,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0253,10,14,82,~,1,1,1,1,1,13569,13576,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0254,10,14,127,~,1,1,1,1,1,13569,13576,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0255,10,15,93,~,1,1,1,1,1,13598,13593,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0256,10,18,19,~,1,1,2,1,2,13846,"13858, 13859",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0257,11,11,19,~,1,1,1,1,1,14765,14785,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0258,11,12,19,~,1,1,1,1,1,14884,14890,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0259,11,12,108,~,1,1,1,1,1,14884,14890,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0260,11,12,82,~,1,1,1,1,1,14884,14890,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0261,11,12,127,~,1,1,1,1,1,14884,14890,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0262,11,12,93,~,1,1,1,1,1,14884,14890,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0263,11,21,19,>,17,17,0,16,0,"15410, 15411, 15412, 15413, 15418, 15419, 15431, 15432, 15435, 15436, 15439, 15441, 15443, 15444, 15447, 15453, 15454",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0264,11,21,19,+<,34,0,42,0,42,,"15487, 15488, 15489, 15490, 15491, 15492, 15493, 15494, 15495, 15496, 15497, 15498, 15499, 15500, 15501, 15502, 15503, 15504, 15505, 15506, 15507, 15508, 15509, 15510, 15511, 15512, 15513, 15514, 15515, 15516, 15517, 15518, 15519, 15520, 15521, 15522, 15523, 15524, 15525, 15526, 15527, 15528",unresolved,span count or continuity mismatch; linking needed
+G0265,11,21,108,+<,34,0,42,0,42,,"15487, 15488, 15489, 15490, 15491, 15492, 15493, 15494, 15495, 15496, 15497, 15498, 15499, 15500, 15501, 15502, 15503, 15504, 15505, 15506, 15507, 15508, 15509, 15510, 15511, 15512, 15513, 15514, 15515, 15516, 15517, 15518, 15519, 15520, 15521, 15522, 15523, 15524, 15525, 15526, 15527, 15528",unresolved,span count or continuity mismatch; linking needed
+G0266,11,21,82,+<,34,0,42,0,42,,"15487, 15488, 15489, 15490, 15491, 15492, 15493, 15494, 15495, 15496, 15497, 15498, 15499, 15500, 15501, 15502, 15503, 15504, 15505, 15506, 15507, 15508, 15509, 15510, 15511, 15512, 15513, 15514, 15515, 15516, 15517, 15518, 15519, 15520, 15521, 15522, 15523, 15524, 15525, 15526, 15527, 15528",unresolved,span count or continuity mismatch; linking needed
+G0267,11,21,127,+<,34,0,42,0,42,,"15487, 15488, 15489, 15490, 15491, 15492, 15493, 15494, 15495, 15496, 15497, 15498, 15499, 15500, 15501, 15502, 15503, 15504, 15505, 15506, 15507, 15508, 15509, 15510, 15511, 15512, 15513, 15514, 15515, 15516, 15517, 15518, 15519, 15520, 15521, 15522, 15523, 15524, 15525, 15526, 15527, 15528",unresolved,span count or continuity mismatch; linking needed
+G0268,11,21,93,+<,34,0,42,0,42,,"15487, 15488, 15489, 15490, 15491, 15492, 15493, 15494, 15495, 15496, 15497, 15498, 15499, 15500, 15501, 15502, 15503, 15504, 15505, 15506, 15507, 15508, 15509, 15510, 15511, 15512, 15513, 15514, 15515, 15516, 15517, 15518, 15519, 15520, 15521, 15522, 15523, 15524, 15525, 15526, 15527, 15528",unresolved,span count or continuity mismatch; linking needed
+G0269,11,22,19,>,6,6,0,5,0,"15573, 15574, 15577, 15578, 15580, 15581",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0270,11,22,108,>,6,6,0,5,0,"15573, 15574, 15577, 15578, 15580, 15581",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0271,11,22,82,>,6,6,0,5,0,"15573, 15574, 15577, 15578, 15580, 15581",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0272,11,22,93,>,6,6,0,5,0,"15573, 15574, 15577, 15578, 15580, 15581",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0273,11,23,19,~,2,2,2,2,2,"15693, 15696","15699, 15700",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0274,11,23,108,~,2,2,2,2,2,"15693, 15696","15699, 15700",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0275,11,23,82,~,2,2,2,2,2,"15693, 15696","15699, 15700",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0276,11,23,127,~,2,2,2,2,2,"15693, 15696","15699, 15700",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0277,11,23,93,~,2,2,2,2,2,"15693, 15696","15699, 15700",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0278,11,23,19,>,4,4,0,4,0,"15701, 15702, 15707, 15709",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0279,11,23,93,>,4,4,0,4,0,"15701, 15702, 15707, 15709",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0280,11,26,19,~,1,1,1,1,1,15906,15911,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0281,11,26,108,~,1,1,1,1,1,15906,15911,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0282,11,26,82,~,1,1,1,1,1,15906,15911,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0283,11,26,127,~,1,1,1,1,1,15906,15911,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0284,11,26,93,~,1,1,1,1,1,15906,15911,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0285,12,1,82,+,6,0,1,0,1,,16012,unresolved,span count or continuity mismatch; linking needed
+G0286,12,1,82,+,6,0,5,0,5,,"16016, 16017, 16018, 16019, 16020",unresolved,span count or continuity mismatch; linking needed
+G0287,12,1,127,+,6,0,1,0,1,,16012,unresolved,span count or continuity mismatch; linking needed
+G0288,12,1,127,+,6,0,5,0,5,,"16016, 16017, 16018, 16019, 16020",unresolved,span count or continuity mismatch; linking needed
+G0289,12,1,93,+,6,0,1,0,1,,16012,unresolved,span count or continuity mismatch; linking needed
+G0290,12,1,93,+,6,0,5,0,5,,"16016, 16017, 16018, 16019, 16020",unresolved,span count or continuity mismatch; linking needed
+G0291,12,1,19,+,6,0,1,0,1,,16013,unresolved,span count or continuity mismatch; linking needed
+G0292,12,1,19,+,6,0,5,0,5,,"16016, 16017, 16018, 16019, 16020",unresolved,span count or continuity mismatch; linking needed
+G0293,12,1,108,+,6,0,1,0,1,,16013,unresolved,span count or continuity mismatch; linking needed
+G0294,12,1,108,+,6,0,5,0,5,,"16016, 16017, 16018, 16019, 16020",unresolved,span count or continuity mismatch; linking needed
+G0295,12,1,19,~,1,1,1,1,1,16025,16028,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0296,12,1,108,~,1,1,1,1,1,16025,16028,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0297,12,1,82,~,1,1,1,1,1,16025,16028,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0298,12,1,127,~,1,1,1,1,1,16025,16028,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0299,12,1,93,~,1,1,1,1,1,16025,16028,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0300,12,5,108,~,1,2,2,2,2,"16264, 16302","16272, 16312",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0301,12,5,127,~,1,2,2,2,2,"16264, 16302","16272, 16313",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0302,12,5,19,~,1,1,1,1,1,16302,16312,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0303,12,5,82,~,1,1,1,1,1,16302,16313,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0304,12,5,93,~,1,1,1,1,1,16302,16313,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0305,12,17,19,~,1,1,1,1,1,16883,16895,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0306,12,17,108,~,1,1,1,1,1,16883,16895,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0307,12,17,82,~,1,1,1,1,1,16883,16895,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0308,12,17,127,~,1,1,1,1,1,16883,16895,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0309,12,17,93,~,1,1,1,1,1,16883,16895,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0310,12,18,19,~,1,1,0,1,0,16963,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0311,12,18,108,~,1,1,0,1,0,16963,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0312,12,18,82,~,1,1,0,1,0,16963,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0313,12,18,127,~,1,1,0,1,0,16963,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0314,12,18,93,~,1,1,0,1,0,16963,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0315,12,18,19,+,6,0,6,0,6,,"16990, 16991, 16992, 16993, 16994, 16995",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0316,12,18,108,+,6,0,6,0,6,,"16990, 16991, 16992, 16993, 16994, 16995",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0317,12,18,82,+,6,0,6,0,6,,"16990, 16991, 16992, 16993, 16994, 16995",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0318,12,18,127,+,6,0,6,0,6,,"16990, 16991, 16992, 16993, 16994, 16995",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0319,12,18,93,+,6,0,6,0,6,,"16990, 16991, 16992, 16993, 16994, 16995",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0320,12,20,82,>,11,11,0,10,0,"17136, 17138, 17140, 17141, 17142, 17143, 17144, 17145, 17147, 17148, 17149",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0321,12,21,19,~,1,1,1,1,1,17206,17199,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0322,12,21,108,~,1,1,1,1,1,17206,17199,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0323,12,21,82,~,1,1,1,1,1,17206,17199,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0324,12,21,127,~,1,1,1,1,1,17206,17199,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0325,12,21,93,~,1,1,1,1,1,17206,17199,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0326,12,22,19,~,1,1,1,1,1,17263,17257,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0327,12,22,108,~,1,1,1,1,1,17263,17257,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0328,12,22,82,~,1,1,1,1,1,17263,17257,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0329,12,22,127,~,1,1,1,1,1,17263,17257,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0330,12,22,93,~,1,1,1,1,1,17263,17257,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0331,12,23,19,~,1,1,0,1,0,17322,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0332,12,23,108,~,1,1,0,1,0,17322,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0333,12,23,82,~,1,1,0,1,0,17322,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0334,12,23,127,~,1,1,0,1,0,17322,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0335,12,23,93,~,1,1,0,1,0,17322,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0336,13,2,19,~,1,1,1,1,1,17820,17832,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0337,13,2,108,~,1,1,1,1,1,17820,17832,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0338,13,2,82,~,1,1,1,1,1,17820,17832,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0339,13,2,127,~,1,1,1,1,1,17820,17832,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0340,13,2,93,~,1,1,1,1,1,17820,17832,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0341,13,4,19,~,3,3,3,3,3,"17938, 17939, 17940","17950, 17951, 17952",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0342,13,4,108,~,3,3,3,3,3,"17938, 17939, 17940","17950, 17951, 17952",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0343,13,4,82,~,3,3,3,3,3,"17938, 17939, 17940","17950, 17951, 17952",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0344,13,4,127,~,3,3,3,3,3,"17938, 17939, 17940","17950, 17951, 17952",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0345,13,4,93,~,3,3,3,3,3,"17938, 17939, 17940","17950, 17951, 17952",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0346,13,4,19,~,1,1,0,1,0,17980,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0347,13,4,108,~,1,1,0,1,0,17980,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0348,13,4,82,~,1,1,0,1,0,17980,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0349,13,4,127,~,1,1,0,1,0,17980,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0350,13,4,93,~,1,1,0,1,0,17980,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0351,13,7,19,~,2,2,2,2,2,"18169, 18171","18183, 18184",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0352,13,7,108,~,2,2,2,2,2,"18169, 18171","18183, 18184",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0353,13,7,82,~,2,2,2,2,2,"18169, 18171","18183, 18184",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0354,13,7,127,~,2,2,2,2,2,"18169, 18171","18183, 18184",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0355,13,7,93,~,2,2,2,2,2,"18169, 18171","18183, 18184",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0356,13,9,19,~,2,1,2,1,2,18317,"18328, 18329",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0357,13,9,108,~,2,1,2,1,2,18317,"18328, 18329",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0358,13,9,82,~,2,1,2,1,2,18317,"18328, 18329",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0359,13,9,127,~,2,1,2,1,2,18317,"18328, 18329",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0360,13,9,93,~,1,1,1,1,1,18317,18329,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0361,13,16,19,+,5,0,5,0,4,,"18691, 18692, 18693, 18694, 18695",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0362,13,16,108,+,5,0,5,0,4,,"18691, 18692, 18693, 18694, 18695",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0363,13,16,19,>,6,6,0,6,0,"18698, 18702, 18706, 18710, 18714, 18718",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0364,13,16,108,>,6,6,0,6,0,"18698, 18702, 18706, 18710, 18714, 18718",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0365,13,22,82,>,10,10,0,9,0,"19148, 19151, 19154, 19155, 19157, 19158, 19159, 19160, 19162, 19164",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0366,13,32,19,~,1,0,1,0,1,,19892,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0367,13,32,108,~,1,0,1,0,1,,19892,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0368,13,32,82,~,1,0,1,0,1,,19892,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0369,13,32,127,~,1,0,1,0,1,,19892,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0370,13,32,93,~,1,0,1,0,1,,19892,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0371,13,33,19,~,2,2,2,2,2,"19899, 19900","19906, 19907",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0372,13,33,108,~,2,2,2,2,2,"19899, 19900","19906, 19907",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0373,13,33,82,~,2,2,2,2,2,"19899, 19900","19906, 19907",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0374,13,33,127,~,2,2,2,2,2,"19899, 19900","19906, 19907",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0375,13,33,93,~,2,2,2,2,2,"19899, 19900","19906, 19907",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0376,14,5,19,~,1,1,1,1,1,20577,20579,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0377,14,5,108,~,1,1,1,1,1,20577,20579,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0378,14,5,82,~,1,1,1,1,1,20577,20579,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0379,14,5,127,~,1,1,1,1,1,20577,20579,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0380,14,5,93,~,1,1,1,1,1,20577,20579,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0381,14,6,19,~,1,1,1,1,1,20620,20630,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0382,14,6,108,~,1,1,1,1,1,20620,20630,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0383,14,6,82,~,1,1,1,1,1,20620,20630,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0384,14,6,127,~,1,1,1,1,1,20620,20630,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0385,14,6,93,~,1,1,1,1,1,20620,20630,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0386,14,9,19,~,2,2,0,2,0,"20836, 20837",,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0387,14,9,108,~,2,2,0,2,0,"20836, 20837",,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0388,14,9,82,~,2,2,0,2,0,"20836, 20837",,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0389,14,9,127,~,2,2,0,2,0,"20836, 20837",,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0390,14,9,93,~,2,2,0,2,0,"20836, 20837",,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0391,14,11–12,19,>,17,17,0,15,0,"21031, 21032, 21033, 21034, 21036, 21038, 21040, 21042, 21044, 21046, 21047, 21049, 21050, 21051, 21052, 21054, 21055",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0392,14,25,82,~,2,2,2,2,2,"22087, 22089","22093, 22094",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0393,14,27,82,~,1,1,1,1,1,22202,22204,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0394,14,27,127,~,1,1,1,1,1,22202,22204,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0395,14,27,93,~,1,1,1,1,1,22202,22204,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0396,14,30,19,~,1,1,1,1,1,22497,22508,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0397,14,32,108,~,1,1,1,1,1,22665,22661,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0398,14,32,82,~,1,1,1,1,1,22665,22661,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0399,14,32,127,~,1,1,1,1,1,22665,22661,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0400,14,32,93,~,1,1,1,1,1,22665,22661,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0401,15,4,93,~,1,1,1,1,1,23043,23047,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0402,15,18,19,~,1,1,1,1,1,23934,23945,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0403,15,18,108,~,1,0,1,0,1,,23945,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0404,15,18,82,~,1,0,1,0,1,,23945,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0405,15,18,127,~,1,0,1,0,1,,23945,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0406,15,18,93,~,1,0,1,0,1,,23945,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0407,15,23,19,>,4,4,0,4,0,"24364, 24365, 24366, 24369",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0408,15,24,19,>,4,4,0,3,0,"24486, 24487, 24488, 24489",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0409,15,23,108,>,4,4,0,4,0,"24364, 24365, 24366, 24369",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0410,15,24,108,>,4,4,0,3,0,"24486, 24487, 24488, 24489",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0411,15,23,82,>,4,4,0,4,0,"24364, 24365, 24366, 24369",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0412,15,24,82,>,4,4,0,3,0,"24486, 24487, 24488, 24489",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0413,15,23,127,>,4,4,0,4,0,"24364, 24365, 24366, 24369",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0414,15,24,127,>,4,4,0,3,0,"24486, 24487, 24488, 24489",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0415,15,23,93,>,4,4,0,4,0,"24364, 24365, 24366, 24369",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0416,15,24,93,>,4,4,0,3,0,"24486, 24487, 24488, 24489",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0417,15,34,19,~,1,2,2,2,2,"25112, 25118","25130, 25133",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0418,15,35,19,~,2,2,2,2,2,"25213, 25214","25216, 25217",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0419,15,35,108,~,2,2,2,2,2,"25213, 25214","25216, 25217",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0420,15,35,82,~,2,2,2,2,2,"25213, 25214","25216, 25217",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0421,15,35,127,~,2,2,2,2,2,"25213, 25214","25216, 25217",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0422,15,35,93,~,2,2,2,2,2,"25213, 25214","25216, 25217",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0423,15,36,19,~,2,2,2,2,2,"25275, 25278","25288, 25289",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0424,15,36,108,~,2,2,2,2,2,"25275, 25278","25288, 25289",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0425,15,36,82,~,2,2,2,2,2,"25275, 25278","25288, 25289",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0426,15,36,127,~,2,2,2,2,2,"25275, 25278","25288, 25289",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0427,15,36,93,~,2,2,2,2,2,"25275, 25278","25288, 25289",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0428,15,36,19,+,24,0,2,0,2,,"25340, 25341",unresolved,span count or continuity mismatch; linking needed
+G0429,15,36,19,+,24,0,2,0,2,,"25343, 25344",unresolved,span count or continuity mismatch; linking needed
+G0430,15,36,19,+,24,0,14,0,14,,"25346, 25347, 25348, 25349, 25350, 25351, 25352, 25353, 25354, 25355, 25356, 25357, 25358, 25359",unresolved,span count or continuity mismatch; linking needed
+G0431,15,36,19,+,24,0,1,0,1,,25361,unresolved,span count or continuity mismatch; linking needed
+G0432,15,36,19,+,24,0,5,0,5,,"25363, 25364, 25365, 25366, 25367",unresolved,span count or continuity mismatch; linking needed
+G0433,15,36,108,+,24,0,2,0,2,,"25340, 25341",unresolved,span count or continuity mismatch; linking needed
+G0434,15,36,108,+,24,0,2,0,2,,"25343, 25344",unresolved,span count or continuity mismatch; linking needed
+G0435,15,36,108,+,24,0,14,0,14,,"25346, 25347, 25348, 25349, 25350, 25351, 25352, 25353, 25354, 25355, 25356, 25357, 25358, 25359",unresolved,span count or continuity mismatch; linking needed
+G0436,15,36,108,+,24,0,1,0,1,,25361,unresolved,span count or continuity mismatch; linking needed
+G0437,15,36,108,+,24,0,5,0,5,,"25363, 25364, 25365, 25366, 25367",unresolved,span count or continuity mismatch; linking needed
+G0438,15,36,82,+,24,0,2,0,2,,"25340, 25341",unresolved,span count or continuity mismatch; linking needed
+G0439,15,36,82,+,24,0,2,0,2,,"25343, 25344",unresolved,span count or continuity mismatch; linking needed
+G0440,15,36,82,+,24,0,14,0,14,,"25346, 25347, 25348, 25349, 25350, 25351, 25352, 25353, 25354, 25355, 25356, 25357, 25358, 25359",unresolved,span count or continuity mismatch; linking needed
+G0441,15,36,82,+,24,0,1,0,1,,25361,unresolved,span count or continuity mismatch; linking needed
+G0442,15,36,82,+,24,0,5,0,5,,"25363, 25364, 25365, 25366, 25367",unresolved,span count or continuity mismatch; linking needed
+G0443,15,36,127,+,24,0,2,0,2,,"25340, 25341",unresolved,span count or continuity mismatch; linking needed
+G0444,15,36,127,+,24,0,2,0,2,,"25343, 25344",unresolved,span count or continuity mismatch; linking needed
+G0445,15,36,127,+,24,0,14,0,14,,"25346, 25347, 25348, 25349, 25350, 25351, 25352, 25353, 25354, 25355, 25356, 25357, 25358, 25359",unresolved,span count or continuity mismatch; linking needed
+G0446,15,36,127,+,24,0,1,0,1,,25361,unresolved,span count or continuity mismatch; linking needed
+G0447,15,36,127,+,24,0,5,0,5,,"25363, 25364, 25365, 25366, 25367",unresolved,span count or continuity mismatch; linking needed
+G0448,15,36,93,+,24,0,2,0,2,,"25340, 25341",unresolved,span count or continuity mismatch; linking needed
+G0449,15,36,93,+,24,0,2,0,2,,"25343, 25344",unresolved,span count or continuity mismatch; linking needed
+G0450,15,36,93,+,24,0,14,0,14,,"25346, 25347, 25348, 25349, 25350, 25351, 25352, 25353, 25354, 25355, 25356, 25357, 25358, 25359",unresolved,span count or continuity mismatch; linking needed
+G0451,15,36,93,+,24,0,1,0,1,,25361,unresolved,span count or continuity mismatch; linking needed
+G0452,15,36,93,+,24,0,5,0,5,,"25363, 25364, 25365, 25366, 25367",unresolved,span count or continuity mismatch; linking needed
+G0453,16,2,19,~,1,1,1,1,1,25521,25526,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0454,16,2,108,~,1,1,1,1,1,25521,25526,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0455,16,2,82,~,1,1,1,1,1,25521,25526,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0456,16,2,127,~,1,1,1,1,1,25521,25526,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0457,16,2,93,~,1,1,1,1,1,25521,25526,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0458,16,11,82,>,8,8,0,7,0,"26153, 26154, 26155, 26156, 26169, 26170, 26172, 26175",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0459,16,23,19,~,1,1,1,1,1,26699,26704,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0460,17,3,19,~,1,1,1,1,1,26882,26887,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0461,17,3,108,~,1,1,1,1,1,26882,26887,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0462,17,3,127,~,1,1,1,1,1,26882,26885,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0463,17,3,93,~,1,1,1,1,1,26882,26885,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0464,17,11,93,~,1,1,0,1,0,27351,,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0465,17,14,127,~,2,2,2,2,2,"27639, 27641","27648, 27649",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0466,17,28,19,>,10,10,0,10,0,"28701, 28703, 28705, 28707, 28712, 28714, 28716, 28718, 28723, 28725",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0467,17,28,19,~,1,2,2,2,2,"28730, 28735","28747, 28748",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0468,17,28,108,~,1,2,2,2,2,"28730, 28735","28747, 28748",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0469,18,2,19,~,2,1,2,1,2,28930,"28935, 28936",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0470,18,2,108,~,2,1,2,1,2,28930,"28935, 28936",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0471,18,2,82,~,2,2,2,2,2,"28930, 28986","28935, 28936",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0472,18,2,127,~,2,2,2,2,2,"28930, 28986","28935, 28937",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0473,18,2,93,~,2,1,2,1,2,28930,"28935, 28937",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0474,18,2,82,~,1,0,2,0,2,,"28989, 28990",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0475,18,2,127,~,1,0,2,0,2,,"28989, 28990",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0476,18,7,82,~,1,1,1,1,1,29360,29369,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0477,18,12,19,~,1,1,1,1,1,29725,29731,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0478,18,12,108,~,1,1,1,1,1,29725,29731,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0479,18,22,19,~,2,2,2,2,2,"30392, 30394","30401, 30402",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0480,18,22,108,~,2,2,2,2,2,"30392, 30394","30401, 30402",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0481,18,22,82,~,2,2,2,2,2,"30392, 30394","30401, 30402",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0482,18,22,127,~,2,2,2,2,2,"30392, 30394","30401, 30402",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0483,18,22,93,~,2,2,2,2,2,"30392, 30394","30401, 30402",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0484,18,26,19,~,1,1,1,1,1,30621,30624,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0485,18,26,108,~,1,1,1,1,1,30621,30624,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0486,18,26,82,~,1,1,1,1,1,30621,30624,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0487,18,26,127,~,1,1,1,1,1,30621,30624,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0488,18,26,93,~,1,1,1,1,1,30621,30624,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0489,19,4,82,~,1,1,1,1,1,31258,31266,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0490,19,7,82,~,1,1,1,1,1,31414,31425,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0491,19,7,19,~,1,1,1,1,1,31449,31454,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0492,19,7,108,~,1,1,1,1,1,31449,31454,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0493,19,11,19,~,1,0,1,0,1,,31831,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0494,19,11,108,~,1,0,1,0,1,,31831,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0495,19,11,82,~,1,0,1,0,1,,31831,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0496,19,11,127,~,1,0,1,0,1,,31831,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0497,19,11,93,~,1,0,1,0,1,,31832,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0498,19,19,82,>,9,9,0,9,0,"32294, 32296, 32298, 32299, 32302, 32304, 32305, 32306, 32307",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0499,19,19,127,>,9,9,0,9,0,"32294, 32296, 32298, 32299, 32302, 32304, 32305, 32306, 32307",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0500,19,19,93,>,9,9,0,9,0,"32294, 32296, 32298, 32299, 32302, 32304, 32305, 32306, 32307",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0501,19,19,93,~,1,1,1,1,1,32337,32339,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0502,19,19,93,~,2,2,2,2,2,"32340, 32341","32345, 32346",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0503,19,19,19,>,4,4,0,4,0,"32344, 32347, 32348, 32349",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0504,19,20,19,~,5,2,2,2,2,"32406, 32407","32413, 32414",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0505,19,20,108,~,5,2,2,2,2,"32406, 32407","32413, 32414",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0506,19,20,82,~,5,2,2,2,2,"32406, 32407","32413, 32414",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0507,19,20,127,~,5,2,2,2,2,"32406, 32407","32413, 32414",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0508,19,20,93,~,5,2,2,2,2,"32406, 32407","32413, 32414",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0509,19,28,19,+,5,0,2,0,2,,"32921, 32922",unresolved,span count or continuity mismatch; linking needed
+G0510,19,28,19,+,5,0,1,0,1,,32924,unresolved,span count or continuity mismatch; linking needed
+G0511,19,28,19,+,5,0,2,0,2,,"32926, 32927",unresolved,span count or continuity mismatch; linking needed
+G0512,19,28,108,+,5,0,2,0,2,,"32921, 32922",unresolved,span count or continuity mismatch; linking needed
+G0513,19,28,108,+,5,0,1,0,1,,32924,unresolved,span count or continuity mismatch; linking needed
+G0514,19,28,108,+,5,0,2,0,2,,"32926, 32927",unresolved,span count or continuity mismatch; linking needed
+G0515,19,28,82,+,5,0,2,0,2,,"32921, 32922",unresolved,span count or continuity mismatch; linking needed
+G0516,19,28,82,+,5,0,1,0,1,,32924,unresolved,span count or continuity mismatch; linking needed
+G0517,19,28,82,+,5,0,2,0,2,,"32926, 32927",unresolved,span count or continuity mismatch; linking needed
+G0518,19,28,127,+,5,0,2,0,2,,"32921, 32922",unresolved,span count or continuity mismatch; linking needed
+G0519,19,28,127,+,5,0,1,0,1,,32924,unresolved,span count or continuity mismatch; linking needed
+G0520,19,28,127,+,5,0,2,0,2,,"32926, 32927",unresolved,span count or continuity mismatch; linking needed
+G0521,19,28,93,+,5,0,2,0,2,,"32921, 32922",unresolved,span count or continuity mismatch; linking needed
+G0522,19,28,93,+,5,0,1,0,1,,32924,unresolved,span count or continuity mismatch; linking needed
+G0523,19,28,93,+,5,0,2,0,2,,"32926, 32927",unresolved,span count or continuity mismatch; linking needed
+G0524,19,28,19,>,8,8,0,7,0,"32937, 32939, 32940, 32942, 32943, 32944, 32945, 32946",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0525,19,28,108,>,8,8,0,7,0,"32937, 32939, 32940, 32942, 32943, 32944, 32945, 32946",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0526,19,28,82,>,8,8,0,7,0,"32937, 32939, 32940, 32942, 32943, 32944, 32945, 32946",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0527,19,28,127,>,8,8,0,7,0,"32937, 32939, 32940, 32942, 32943, 32944, 32945, 32946",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0528,19,28,93,>,8,8,0,7,0,"32937, 32939, 32940, 32942, 32943, 32944, 32945, 32946",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0529,19,35,93,~,1,0,1,0,1,,33320,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0530,19,37,19,~,2,2,2,2,2,"33456, 33457","33464, 33465",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0531,20,12,19,~,2,2,2,2,2,"35123, 35126","35136, 35137",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0532,20,12,108,~,2,2,2,2,2,"35123, 35126","35136, 35137",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0533,20,12,82,~,2,2,2,2,2,"35123, 35126","35136, 35137",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0534,20,12,127,~,2,2,2,2,2,"35123, 35126","35136, 35137",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0535,20,12,93,~,2,2,2,2,2,"35123, 35126","35136, 35137",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0536,21,4,19,~,1,2,2,2,2,"36412, 36432","36419, 36435",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0537,21,18,19,~,1,1,1,1,1,37465,37470,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0538,21,18,108,~,1,1,1,1,1,37465,37470,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0539,21,18,82,~,1,1,1,1,1,37465,37470,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0540,21,18,127,~,1,1,1,1,1,37465,37470,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0541,21,18,93,~,1,1,1,1,1,37465,37470,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0542,21,18,19,~,2,0,1,0,1,,37483,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0543,21,18,108,~,2,0,1,0,1,,37483,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0544,21,18,82,~,2,0,1,0,1,,37483,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0545,21,18,127,~,2,0,1,0,1,,37483,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0546,21,18,93,~,2,0,1,0,1,,37483,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0547,21,22,19,~,1,1,1,1,1,37799,37817,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0548,21,22,108,~,1,1,1,1,1,37799,37817,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0549,21,22,82,~,1,1,1,1,1,37799,37817,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0550,21,22,127,~,1,1,1,1,1,37799,37817,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0551,21,22,93,~,1,1,1,1,1,37799,37817,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0552,22,1,19,~,2,2,2,2,2,"37847, 37848","37855, 37856",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0553,22,1,108,~,2,2,2,2,2,"37847, 37848","37855, 37856",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0554,22,1,82,~,2,2,2,2,2,"37847, 37848","37855, 37856",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0555,22,1,127,~,2,2,2,2,2,"37847, 37848","37855, 37856",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0556,22,1,93,~,2,2,2,2,2,"37847, 37848","37855, 37856",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0557,22,2,108,+,4,0,1,0,1,,37902,unresolved,span count or continuity mismatch; linking needed
+G0558,22,2,108,+,4,0,3,0,3,,"37904, 37905, 37906",unresolved,span count or continuity mismatch; linking needed
+G0559,22,2,19,+,4,0,4,0,4,,"37903, 37904, 37905, 37906",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0560,22,2,82,+,4,0,4,0,4,,"37903, 37904, 37905, 37906",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0561,22,2,127,+,4,0,4,0,4,,"37903, 37904, 37905, 37906",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0562,22,2,93,+,4,0,4,0,4,,"37903, 37904, 37905, 37906",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0563,22,6,82,>,5,4,0,4,0,"38021, 38023, 38025, 38027",,unresolved,span count or continuity mismatch; linking needed
+G0564,22,8,19,~,2,2,2,2,2,"38090, 38092","38101, 38102",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0565,22,8,108,~,2,2,2,2,2,"38090, 38092","38101, 38102",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0566,22,8,82,~,2,2,2,2,2,"38090, 38092","38101, 38102",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0567,22,8,127,~,2,2,2,2,2,"38090, 38092","38101, 38102",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0568,22,8,93,~,2,2,2,2,2,"38090, 38092","38101, 38102",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0569,22,13,93,~,1,0,1,0,1,,38254,unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0570,22,26,19,+,4,0,1,0,1,,38587,unresolved,span count or continuity mismatch; linking needed
+G0571,22,26,19,+,4,0,3,0,3,,"38589, 38590, 38591",unresolved,span count or continuity mismatch; linking needed
+G0572,22,26,108,+,4,0,1,0,1,,38587,unresolved,span count or continuity mismatch; linking needed
+G0573,22,26,108,+,4,0,3,0,3,,"38589, 38590, 38591",unresolved,span count or continuity mismatch; linking needed
+G0574,22,26,82,+,4,0,4,0,4,,"38588, 38589, 38590, 38591",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0575,22,26,127,+,4,0,4,0,4,,"38588, 38589, 38590, 38591",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0576,22,26,93,+,4,0,4,0,4,,"38588, 38589, 38590, 38591",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0577,22,27,19,>,5,5,0,5,0,"38606, 38607, 38608, 38610, 38611",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0578,22,27,108,>,5,5,0,5,0,"38606, 38607, 38608, 38610, 38611",,structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0579,22,34,19,~,2,2,3,2,3,"38830, 38831","38836, 38837, 38838",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0580,22,34,108,~,2,2,3,2,3,"38830, 38831","38836, 38837, 38838",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0581,22,34,82,~,2,2,3,2,3,"38830, 38831","38836, 38837, 38838",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0582,22,34,127,~,2,2,3,2,3,"38830, 38831","38836, 38837, 38838",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0583,22,34,93,~,2,2,3,2,3,"38830, 38831","38836, 38837, 38838",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0584,22,36,19,+,12,0,4,0,4,,"38893, 38894, 38895, 38896",unresolved,span count or continuity mismatch; linking needed
+G0585,22,36,19,+,12,0,4,0,4,,"38898, 38899, 38900, 38901",unresolved,span count or continuity mismatch; linking needed
+G0586,22,36,19,+,12,0,3,0,3,,"38903, 38904, 38905",unresolved,span count or continuity mismatch; linking needed
+G0587,22,36,19,+,12,0,1,0,1,,38908,unresolved,span count or continuity mismatch; linking needed
+G0588,22,36,108,+,12,0,5,0,5,,"38893, 38894, 38895, 38896, 38897",unresolved,span count or continuity mismatch; linking needed
+G0589,22,36,108,+,12,0,4,0,4,,"38899, 38900, 38901, 38902",unresolved,span count or continuity mismatch; linking needed
+G0590,22,36,108,+,12,0,1,0,1,,38904,unresolved,span count or continuity mismatch; linking needed
+G0591,22,36,108,+,12,0,1,0,1,,38906,unresolved,span count or continuity mismatch; linking needed
+G0592,22,36,108,+,12,0,1,0,1,,38908,unresolved,span count or continuity mismatch; linking needed
+G0593,22,36,82,+,12,0,5,0,5,,"38893, 38894, 38895, 38896, 38897",unresolved,span count or continuity mismatch; linking needed
+G0594,22,36,82,+,12,0,4,0,4,,"38899, 38900, 38901, 38902",unresolved,span count or continuity mismatch; linking needed
+G0595,22,36,82,+,12,0,1,0,1,,38904,unresolved,span count or continuity mismatch; linking needed
+G0596,22,36,82,+,12,0,2,0,2,,"38907, 38908",unresolved,span count or continuity mismatch; linking needed
+G0597,22,36,127,+,12,0,5,0,5,,"38893, 38894, 38895, 38896, 38897",unresolved,span count or continuity mismatch; linking needed
+G0598,22,36,127,+,12,0,3,0,3,,"38899, 38900, 38901",unresolved,span count or continuity mismatch; linking needed
+G0599,22,36,127,+,12,0,2,0,2,,"38903, 38904",unresolved,span count or continuity mismatch; linking needed
+G0600,22,36,127,+,12,0,1,0,1,,38906,unresolved,span count or continuity mismatch; linking needed
+G0601,22,36,127,+,12,0,1,0,1,,38908,unresolved,span count or continuity mismatch; linking needed
+G0602,22,36,93,+,12,0,5,0,5,,"38893, 38894, 38895, 38896, 38897",unresolved,span count or continuity mismatch; linking needed
+G0603,22,36,93,+,12,0,3,0,3,,"38899, 38900, 38901",unresolved,span count or continuity mismatch; linking needed
+G0604,22,36,93,+,12,0,2,0,2,,"38903, 38904",unresolved,span count or continuity mismatch; linking needed
+G0605,22,36,93,+,12,0,2,0,2,,"38907, 38908",unresolved,span count or continuity mismatch; linking needed
+G0606,22,37,19,+,9,0,9,0,9,,"38946, 38947, 38948, 38949, 38950, 38951, 38952, 38953, 38954",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0607,22,37,108,+,9,0,9,0,9,,"38946, 38947, 38948, 38949, 38950, 38951, 38952, 38953, 38954",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0608,22,37,82,+,9,0,9,0,9,,"38946, 38947, 38948, 38949, 38950, 38951, 38952, 38953, 38954",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0609,22,37,127,+,9,0,9,0,9,,"38946, 38947, 38948, 38949, 38950, 38951, 38952, 38953, 38954",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0610,22,37,93,+,9,0,9,0,9,,"38946, 38947, 38948, 38949, 38950, 38951, 38952, 38953, 38954",structurally linked,marker count and contiguous record count agree (including punctuation); edition check separate
+G0611,22,45,19,~,2,0,2,0,2,,"39255, 39256",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0612,22,45,108,~,2,0,2,0,2,,"39255, 39256",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0613,22,45,82,~,2,0,2,0,2,,"39255, 39256",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0614,22,45,127,~,2,0,2,0,2,,"39255, 39256",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0615,22,45,93,~,2,0,2,0,2,,"39255, 39256",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0616,23,16–17,82,>,33,29,0,29,0,"40645, 40646, 40649, 40651, 40652, 40654, 40655, 40659, 40662, 40666, 40670, 40671, 40672, 40675, 40678, 40679, 40680, 40681, 40682, 40683, 40684, 40685, 40686, 40688, 40691, 40692, 40693, 40695, 40698",,unresolved,span count or continuity mismatch; linking needed
+G0617,23,21,19,~,1,2,2,2,2,"40938, 40957","40943, 40960",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0618,23,21,82,~,1,3,3,3,3,"40938, 40945, 40957","40943, 40952, 40960",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0619,23,21,127,~,1,3,3,3,3,"40938, 40945, 40957","40943, 40952, 40960",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0620,23,21,93,~,1,3,3,3,3,"40938, 40945, 40957","40943, 40952, 40960",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0621,23,21,108,~,1,1,1,1,1,40957,40960,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0622,23,29,19,+,5,0,1,0,1,,41417,unresolved,span count or continuity mismatch; linking needed
+G0623,23,29,19,+,5,0,1,0,1,,41420,unresolved,span count or continuity mismatch; linking needed
+G0624,23,29,19,+,5,0,1,0,1,,41422,unresolved,span count or continuity mismatch; linking needed
+G0625,23,29,108,+,5,0,1,0,1,,41417,unresolved,span count or continuity mismatch; linking needed
+G0626,23,29,108,+,5,0,1,0,1,,41420,unresolved,span count or continuity mismatch; linking needed
+G0627,23,29,108,+,5,0,1,0,1,,41422,unresolved,span count or continuity mismatch; linking needed
+G0628,23,29,93,+,5,0,1,0,1,,41417,unresolved,span count or continuity mismatch; linking needed
+G0629,23,29,93,+,5,0,1,0,1,,41419,unresolved,span count or continuity mismatch; linking needed
+G0630,23,29,93,+,5,0,1,0,1,,41423,unresolved,span count or continuity mismatch; linking needed
+G0631,23,29,93,+,5,0,1,0,1,,41438,unresolved,span count or continuity mismatch; linking needed
+G0632,24,9,93,~,1,1,1,1,1,42773,42782,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0633,24,15,93,~,2,1,2,1,2,43256,"43262, 43264",unresolved,"uncertain original/moved counts, string, continuity or multiple events of same length"
+G0634,24,15,19,~,3,3,3,3,3,"43294, 43296, 43297","43304, 43305, 43306",structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0635,24,16,19,~,1,1,1,1,1,43392,43400,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0636,24,16,108,~,1,1,1,1,1,43392,43400,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0637,24,16,82,~,1,1,1,1,1,43392,43400,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0638,24,16,127,~,1,1,1,1,1,43392,43400,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0639,24,16,93,~,1,1,1,1,1,43392,43400,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0640,24,24,19,~,1,1,1,1,1,43914,43916,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0641,24,24,108,~,1,1,1,1,1,43914,43916,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0642,24,24,82,~,1,1,1,1,1,43914,43916,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0643,24,24,127,~,1,1,1,1,1,43914,43916,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"
+G0644,24,24,93,~,1,1,1,1,1,43914,43916,structurally linked,"same verse and witness, count, continuity and Beta letters agree; alignment separately validated"

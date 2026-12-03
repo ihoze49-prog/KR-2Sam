@@ -1,0 +1,5 @@
+source,local_filename_for_rebuild,bytes,sha256,source_reference
+CATSS Greek textual variants,10-2Sam-beta.txt,938140,b2d3301b43f441231fd944ce39677cb7f9778303d1822182715bdccd3b72352d,https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxvar/2Historical/10-2Sam-beta.txt
+CATSS Hebrew-Greek alignment,12.2Sam.par,213756,ed07dea4e301b11b4e48bba62bca62a2e9f4755d79ddce6962013a52fcf619e5,https://ccat.sas.upenn.edu/gopher/text/religion/biblical/
+Cambridge edition of Samuel,,21169637,d905bd6c5ac85019dd57d045e7f0a97ba13fb65e2aaa7374ecde55d00019442a,"Brooke, McLean and Thackeray, Cambridge 1927, vol. II part I"
+Antiochene edition transcription,,2861551,3ac5ce364ef69aaa9fd1e574c6eef63680993fbd540bb50ef9fc1b6aff281f06,"Fernandez Marcos and Busto Saiz, El texto antioqueno de la Biblia griega I (Madrid 1989); supplied transcription, not original edition"
